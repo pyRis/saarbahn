@@ -11,10 +11,10 @@ When Saarbahn announces a strike, add its start and end times to
 
 ```js
 export default [
-  { start: "2026-08-07T08:00:00+02:00", end: null },
+  { start: "2026-08-11T08:00:00+02:00", end: null },
   {
-    start: "2026-08-03T11:00:00+02:00",
-    end: "2026-08-04T19:00:00+02:00",
+    start: "2026-08-11T11:00:00+02:00",
+    end: "2026-08-15T19:00:00+02:00",
   },
 ];
 ```
